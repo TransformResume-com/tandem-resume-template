@@ -10,6 +10,14 @@
 
 A one-page A4 resume with a small square photo for fresh MBA and PGDM graduates in human resources and organisational behaviour. Two equal columns hold education, projects, certifications and skills on the left, and internships, positions of responsibility with a team size and role line, and awards on the right. Warm walnut text on white with a pale sand strip and turquoise ticks, and the header closes up neatly when the photo is hidden.
 
+## Who this is for
+
+A one-page A4 resume with a small square photo for fresh MBA and PGDM graduates in human resources and organisational behaviour.
+
+## Keywords
+
+Tandem resume template, Tandem resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
